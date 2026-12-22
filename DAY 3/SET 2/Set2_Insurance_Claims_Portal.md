@@ -129,3 +129,5 @@ Reference story: US01 = 2 points, because it is small, clear and low in uncertai
 * **Sprint Backlog:** Sprint Goal, selected items and the plan.
 * **Increment:** usable output that meets the Definition of Done.
 
+  codex resume 01a2821c-f0b6-72f1-ae26-5c7e0dab5864
+

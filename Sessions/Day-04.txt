@@ -1,0 +1,439 @@
+Simulation Setup: Each team plays one complete Sprint, compressed: a few short “simulated days”, every Scrum event run by the trainees themselves.
+
+Product Owner:The trainer; Owns the backlog order, answers questions, accepts or rejects work at the Review — and injects surprises.
+Scrum Master:One trainee per team; Facilitates every event, keeps timeboxes, logs and chases impediments.
+Developers:The rest of the team; Plan the work, break stories into tasks, “build” by moving cards, demo the result.
+Observer:One trainee (optional); Watches silently with a checklist and reports what they saw at the Retrospective.
+
+The Product Backlog for Sprint 1
+Total 10 stories (order by valuable first), 47 story points
+Top = most valuable. Teams may NOT reorder it — only the Product Owner can.
+
+The stories, acceptance criteria and estimates your teams produced in the User Stories workshop.
+Total: 47 points — far more than one Sprint can hold.
+
+Rules of the Game
+1. Stay in role
+2. Respect timeboxes
+3. Everything on the board
+4. React with Scrum
+5. Done means DoD
+6. Observer stays silent
+
+----------------------------------
+Sprint Planning Simulation:
+The Scrum Master facilitates. The PO explains value. The Developers decide what fits and how.
+Output: The Sprint Backlog: Sprint Goal + selected stories + task plan.
+
+For the first spring - no velocity, conservative as we have to learn our pace so the first spring will be based on capacity rather than velocity.
+
+WHY -> WHAT -> HOW -> COMMIT
+
+Step 1 — Agree the Sprint Goal
+
+For Sprint-01
+Team size: 5
+Spring length: 4-5 programming days
+Total story point to cover: 18 (Stories 1, 2, 3, 5, 7 = 5 + 3 + 2 + 3 + 5. Story 4 skipped: it does not serve the goal and would push past capacity)
+
+Step 2 — Select Stories for the Goal
+
+Analyze the stories selected to complete in the sprint and then frame the Sample Sprint Goal "Learners can log in and see their attendance, marked by their trainer, with a warning below 75%.”
+
+Step 3 — Break Stories into Tasks
+
+Step 4 — Commit with a Fist of Five
+5: Fully confident
+4: Confident
+3: OK, some doubts
+2: Real concerns
+1: achievable
+
+Everyone shows 1–5 fingers at the same time; Anyone at 1 or 2 explains their concern; Adjust the plan — remove a story, change a task; Vote again until everyone shows 3 or more
+
+Important: The Developers commit to the Sprint Goal — doing their best to reach it. The scope can still be negotiated with the PO as they learn.
+
+----------------------------------
+Daily Stand-up Simulation
+Rules
+1. 15 minutes — hard stop
+2. Stand at the board
+3. Talk to the team, not to the Scrum Master
+4. Problem-solving happens AFTER this is what "Parking lot" is (Write long topics on a “parking lot” note; discuss after, with only the people needed.)
+5. Same time, same place, every day
+
+What every developer has to think/answer to themselves:
+1. What did I do yesterday that helped the team meet the Sprint Goal?
+2. What will I do today to help the team meet the Sprint Goal?
+3. Do I see any impediment that stops me or the team?
+
+Scrum master: Keep the timer, park long discussions, log Developer impediment (if any).
+
+A Good example
+Developer A: Yesterday I finished “mark one absent”. Today I’ll start “mark all present”. No blockers.
+Developer B: Login is half done. I’ll keep going today. No blockers.
+Developer D: I found a bug in the % calculation —
+				Scrum Master: “Let’s park that. D, A and I will meet right after.”
+Developer E: I’m blocked: the company-login test system is down until next week.
+				Scrum Master: “Logged as an impediment. I’ll talk to IT this morning and update you.”
+Scrum Master: Sprint Goal still looks reachable except login. 12 minutes — thanks, everyone.
+
+Observer checkes timeline, participation of every blocker, impediment reporting, board updation.
+
+----------------------------------
+Backlog Refinement Session
+
+	Running a Refinement Session
+		Pick: PO brings the next 4–5 stories from the backlog
+		Clarify: Team asks questions; PO explains the need
+		Split: Anything over 8 points is split
+		Criteria: Write or improve acceptance criteria
+		Estimate: Quick planning poker
+		Ready?: Check against your Definition of Ready
+
+Select the remaining stories from product backlog, check their DoR status, convert every "No" or "Almost" status to Yes
+
+1. Scrum Master runs the agenda; PO answers questions
+2. Write or improve acceptance criteria for each story
+3. Split any story above 8 points
+4. Re-estimateRe-estimate with planning poker
+5. Mark each story Ready / Not ready against your DoR
+
+PO watches for
+- Did the team ask the PO, or guess?
+- Did they split instead of over-estimating?
+- Did they use their own DoR?
+
+Output to show
+- Updated stories with acceptance criteria
+- New estimates
+- A clear Ready / Not ready label
+
+----------------------------------
+Injected Impediment
+1. Scrum Master logs the impediment (ID, owner, status)
+2. Flag story 1 on the board
+3. Developers discuss the options for 5 minutes
+4. Tell the PO what you propose
+5. Update the plan and the burndown
+
+PO watches for
+1. Did they tell the PO straight away?
+2. Did they keep working on the rest?
+3. Did the SM escalate outside the team?
+
+Output to show
+1. An impediment log entry
+2. A flagged card
+3. A decision agreed with the PO
+
+----------------------------------
+Changed Requirement
+
+Add the waitlist to the backlog and re-order it with the Product Owner.
+
+Q.1 Does it belong in THIS Sprint?
+Ans: The Product Owner decides the order of the backlog. The Developers decide what fits in a Sprint.
+
+Q.2 Who decides where it goes?
+The Product Owner
+
+Q.3 What happens to the rest of the backlog?
+The Product Owner
+
+                                                                      --------- Yes, and the goal is now obsolete → PO may cancel the Sprint (rare).
+                                                                      |
+																	  |
+New request mid-Sprint -> Does it change or threaten the Sprint Goal? ---------No → add to the Product Backlog. PO orders it for the next Sprint.
+                                                                      |
+																	  |
+																	  --------- Urgent but small? Team and PO may swap it for equal scope — goal unchanged.
+
+
+Steps
+1. Decide: does the waitlist threaten the current Sprint Goal?
+2. Write the waitlist stories (or use the samples)
+3. Estimate them with quick planning poker
+4. With the PO, place them using value vs effort and MoSCoW
+5. Show the new top 8 of the backlog
+
+Output to show
+- A decision about the current Sprint
+- Waitlist stories with estimates
+- A re-ordered backlog
+
+PO oobserver
+1. Did they protect the Sprint?
+2. Did the PO — not the team — decide the order?
+3. Did something else move down?
+
+----------------------------------
+
+Sprint Review Simulation
+
+Sprint Review Agenda
+1. Welcome: Scrum Master states the Sprint Goal and who is attending
+2. What was Done: PO says which items are Done and which are not
+3. Demo: Developers show each Done story — live, step by step
+4. Check the criteria: For each acceptance criterion: pass or fail, in front of everyone
+5. Feedback: PO and stakeholders react; new ideas are captured
+6. Update the backlog: PO re-orders the backlog for the next Sprint
+
+steps
+1. Scrum Master opens: Sprint Goal, what is Done, what is not
+2. Developers demo each Done story, criterion by criterion
+3. PO marks each criterion pass or fail
+4. PO and team discuss feedback and the waitlist
+5. PO updates the backlog order
+
+Output to show
+1. A completed demo sheet
+2. Accepted / not accepted stories
+3. Feedback captured as new backlog items
+
+PO looking for
+- Is the demo against criteria, not a tour?
+- Honest about what is not Done?
+- Feedback turned into backlog items?
+
+Product Owner
+1. “Show me — what happens if the batch is empty?”
+2. “Is this Done by your Definition of Done? Was it tested on mobile?”
+3. “Why is login not finished? What did you do about it?”
+4. “If I were a trainer with 40 learners, would this save me time?”
+5. “What would you build next, and why?”
+6. “Did the waitlist change affect this Sprint?”
+
+The PO accepts a story only if every acceptance criterion passed and the Definition of Done is met.
+
+--------------------
+Sprint Retrospective Simulation
+Framework
+Set the stage -> Gather data -> Find insights -> Decide actions -> Close
+
+Steps
+1. Set the stage: one word each about the Sprint
+2. Silently write “went well” and “to improve” notes
+3. Observer shares their stand-up notes
+4. Group the notes; vote on the top 2 problems
+5. Agree 1–3 actions — specific, owned, checkable
+
+PO looks for
+- Did everyone speak?
+- Was it about the process, not blame?
+- Are actions specific and owned?
+
+Output to show
+1. A retro board with three columns
+2. 1–3 action items with owners
+4. Actions added to the Sprint 2 backlog
+
+Review last Sprint’s actions first. An action that keeps coming back means something is not changing. Put each action on the Sprint board as a card, so it gets done during the Sprint, not just discussed.
+
+--------------------
+Velocity and the Burndown
+Only Done counts
+Velocity ≠ commitment
+Go through the burndown chart & then forecast
+--------------------
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+How Agile Enables Continuous Delivery
+Agile asks for working software every Sprint. Continuous delivery makes the software releasable at any moment, through small changes that are integrated and checked automatically.
+
+Code -> Build -> Test -> Release
+
+Continuous Integration (CI): Developers merge small changes into the shared main branch at least daily. Every merge triggers an automated build and tests, so problems show up within minutes.
+
+Without CI: Everyone works alone for weeks; merging at the end causes days of conflicts — “integration hell”.
+With CI: Small merges every day; a broken change is found the same morning, by the person who just made it.
+
+Continuous Integration: Commit -> Build -> Test
+Continuous Delivery: Commit -> Build -> Test -> Deploy to staging -> Release: a person clicks
+Continuous Deployment: Commit -> Build -> Test -> Deploy to staging -> Release: automatic
+
+
+A Delivery Pipeline
+Commit / push: A developer pushes a small change
+	|
+Lint: Code style and common errors
+	|
+Unit tests: Fast automated tests
+	|
+Code review: Another developer approves
+	|
+Merge to main: Protected main branch
+	|
+Build + deploy to test: Packaged and installed on the test server
+
+Why Small Batches Matter
+Lower risk: Fewer changes per release, easier to test and to undo.
+Faster feedback: Users see each improvement sooner and tell you if it is wrong.
+Matches Agile: Small user stories naturally become small, frequent releases.
+
+Core CI Practices
+1. Merge to main at least daily: Long-lived branches drift apart and are painful to merge.
+2. Every merge is built and tested: Automatically — no “it works on my machine”.
+3. Keep the build fast: Aim for feedback in minutes, so people wait for it.
+4. Fix a broken build first: A red build blocks everyone; fixing it beats any new work.
+5. Small commits with clear messages: Easy to review, easy to undo.
+6. Everyone can see the build status: A shared dashboard or the PR page shows green or red.
+
+Trunk-based development: Everyone merges small changes to main daily; short feature branches at most. Best for CI.
+Feature branches + pull requests: A branch per story, merged through a reviewed pull request. Fine — if branches stay short.
+
+Short-lived branches (hours to a day) → merged often → easy
+             _______		 _______		 _______	 	_______
+			/       \		/       \		/       \		/       \
+---------------------------------------------------------------------------------
+
+
+Long-lived branch (weeks) → drifts far from main → painful merge
+             ______________________________________________________
+			/                                                      \
+---------------------------------------------------------------------------------
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+Role of Automation in Agile Teams
+Automation means computers run the repeatable checks and steps — style checks, tests, builds, deployments — every time, the same way.
+
+What we can automate?
+1. Code style and formatting
+2. Unit test
+3. Integration/API test
+4. Build and packaging
+5. Deploy to test server
+6. Security and dependency check 
+
+What we can not automate?
+1. Code review of design and logic
+2. Exploratory testing and usability
+
+-=-=-=-=-=-=-=-=-=-=-=-=
+
+The Test Pyramid
+Unit tests: Test one small piece (a function) in isolation. Milliseconds each — run them on every push.
+Integration tests: Check that parts work together — code with the database, one service with another.
+End-to-end tests: Drive the real app like a user. Valuable but slow and easy to break — keep them few.
+
+Linting and Static Analysis: A linter reads the code — without running it — and flags style problems and likely bugs: unused variables, missing imports, inconsistent formatting. Why it helps Agile teams
+- Ends style arguments in code review
+- Catches simple bugs in seconds
+- Keeps code readable for the whole team
+
+A linter reports problems; a formatter (like Black) rewrites the code to the agreed style automatically.
+
+Automated Unit Tests
+Automated Build and Packaging: The build turns source code into something that can run — installing dependencies, compiling or packaging, and labelling it with a version.
+
+Clean env -> Install deps -> Package -> Store artifact
+
+1. Dependency scanning: Warns when a library you use has a known vulnerability.
+2. Static security analysis: Looks for risky code patterns such as unsafe queries.
+3. Secret scanning: Blocks passwords or API keys committed into the code.
+4. Licence checks: Flags libraries whose licence your company does not allow.
+5. Container / image scanning: Checks the packaged app’s operating system layers.
+6. Shift left: All of these run early in the pipeline, not after release.
+
+Automation answers “is it built right?”. Only people can answer “is it the right thing?”.
+
+-=-=-=-=-=-=-=-=-=-=-=-=
+
+DevOps is a culture and set of practices that brings development and operations together, so teams can deliver changes quickly and run them reliably.
+
+CALMS — Five Parts of DevOps
+C: Culture; Shared responsibility, trust and no blame between dev and ops.
+A: Automation; Build, test, deploy and infrastructure handled by the pipeline.
+L: Lean;Small batches, limited work in progress, remove waste and waiting.
+M: Measurement; Measure flow and quality — for example the DORA metrics.
+S: Sharing; Share knowledge, tools and lessons across teams.
+
+The Three Ways of DevOps
+1 Flow: Make work move smoothly from idea to users: small batches, fewer hand-offs, visible work.
+2 Feedback: Get fast feedback from every stage back to the people who can fix it.
+3. Continual learning: Experiment, learn from failure without blame, and improve every day.
+
+The Four DORA Metrics
+Deployment frequency
+Lead time for changes
+Change failure rate
+Time to restore service
+
+-=-=-=-=-=-=-=-=-=-=-=-=
+Practical — The Definition of Done as a Pipeline
+
+1. Start from your DoD: Take the Definition of Done your team agreed in the User Stories workshop.
+2. Sort each item: Can a machine check it? Which pipeline stage? Or must a person check it?
+3. Design the pipeline: Lint → unit test → code review → merge (→ build and deploy to test).
+4. Walk a story through it: Follow one pull request from push to merge and see which DoD items are proven.
+
+When the Pipeline Fails
+1. Read the failing stage’s log — the first error, not the last
+2. Reproduce it on your machine (run the same command)
+3. Fix it — or revert if it will take long
+4. Push again and watch it go green
+5. If the pipeline itself is wrong, fix the pipeline, not the test
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+A distributed Agile team works as one Scrum team — one backlog, one Sprint Goal — while its members sit in different places or time zones. Keep all Scrum events and artifacts, but run them through video, shared boards and written communication.
+
+Daily scrum: Video call/written asyc stand-up
+Spring planning: Video + shared jira board
+Spring Review: Screen share demo
+Retrospective: Online whiteboard
+Backlog refinement: Comment on soties before the call
+Sprint backlog: Physical board
+Team agreement: Written on a confluence page
+
+Channel; features
+Face to face; Tone, body language, instant back and forth
+Video call: face, Tone, slight delay
+voice call/huddle: Tone, no face
+chat: Quick, but tone is easily misread
+document/email: clear record but slowest feedback
+
+Working across zone: look for overlapping time (Take care for daylight saving time also) or go async
+
+Async Stand-ups & Communication
+In an async stand-up, each team member writes their update in a shared channel within an agreed window, instead of joining a live call. A bot or the Scrum Master posts the prompt; everyone replies in a thread by a deadline; blockers are tagged and followed up.
+
+Go live (sync) when…
+- The Sprint Goal is at risk
+- Several blockers depend on each other
+- The team is new and still building trust
+- Async threads keep going round in circles
+
+Rules for async comppunicarion
+1. Fixed window: Post by an agreed time (for example 11:00 IST) every working day.
+2. One thread: Reply in the bot’s thread, not as new messages — keeps the channel tidy.
+3. Tag blockers: Name the person who can help: “@Ravi”. Untagged blockers get missed.
+4. Read everyone’s: Async only works if people read and react — use a ✅ emoji to show you have read it.
+5. Scrum Master summary: SM posts a short summary and follows up every blocker the same day.
+6. Escalate to live: Anything needing more than three replies moves to a quick call.
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Tools for Distributed Agile
+Jira (For work): Backlog, Sprint board, stories, bugs, reports — the single source of truth for what is being done. Habits to form-
+1. Move your card the moment status changes
+2. Comment on the ticket, not in private chat
+3. @mention to ask for help
+4. Flag blockers; unflag when solved
+5. Link the pull request to the ticket
+
+Confluence (THE KNOWLEDGE): Pages that last: working agreements, DoD, decisions, meeting notes, retrospectives, how-tos, Decision log, Contacts & time zones, Onboarding guide
+
+Slack (THE CONVERSATION): Quick talk: channels, threads, async stand-ups, huddles, notifications from Jira and the pipeline. Habits to form-
+1. One topic per channel
+2. Prefix with the project (tms-)
+3. Bots in their own channel
+4. Use threads for every reply
+
+Use cases
+Report to daily progress: Slack stand-up thread + Jira call
+Ask a quick question: Slack thread
+Record a decision: Confluence decision page
+Track a piece of work: Jira ticket
+Raise a blocker: Jira flag + slack
+Discuss a hard problem: Huddle
+Share a definition of done: Confluence page
