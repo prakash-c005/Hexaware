@@ -1,0 +1,26 @@
+SET 1 – E-COMMERCE CATALOGUE AND TRAFFIC ANALYSIS
+
+Task 1: BST of 15 product categories
+  Inorder: ['Accessories', 'Audio', 'Books', 'Cameras', 'Clothing', 'Computers', 'Desktops', 'Electronics', 'Fiction', 'Laptops', 'Men', 'Mobiles', 'Non-Fiction', 'Tablets', 'Women']
+  Preorder: ['Electronics', 'Books', 'Audio', 'Accessories', 'Clothing', 'Cameras', 'Computers', 'Desktops', 'Mobiles', 'Fiction', 'Men', 'Laptops', 'Non-Fiction', 'Women', 'Tablets']
+  Postorder: ['Accessories', 'Audio', 'Cameras', 'Desktops', 'Computers', 'Clothing', 'Books', 'Laptops', 'Men', 'Fiction', 'Tablets', 'Women', 'Non-Fiction', 'Mobiles', 'Electronics']
+  Search 'Mobiles': True | Search 'Toys': False
+
+Task 2: SKU hashing
+  Chaining buckets: [[], [('SKU-1', 'Wireless Mouse'), ('SKU-8', 'USB Keyboard')], [], [], [], [], []]
+  Collision bucket contains both: Wireless Mouse / USB Keyboard
+  100,000 SKU lookups (1,000 repeated lookups): dict=0.000033s, chained table=0.000609s
+  Built-in dict is generally preferred for production lookups.
+
+Task 3: Microservice dependency graph
+  BFS deployment traversal: ['cart', 'pricing', 'inventory', 'payment', 'notification']
+  DFS deployment traversal: ['cart', 'pricing', 'inventory', 'payment', 'notification']
+  Circular dependency in normal graph: False
+  Circular dependency after adding inventory -> cart: True
+
+Task 4: Busiest continuous 3-hour window
+  Start hour=17:00, values=[240, 260, 230], total=730, average=243.33 requests/min
+
+Task 5: Gift-card pair sum
+  Values=[10, 15, 20, 25, 30, 35, 40, 45, 50], target=60
+  Matching pairs: [(10, 50), (15, 45), (20, 40), (25, 35)]

@@ -1,0 +1,34 @@
+SET 3 – LOGISTICS NETWORK AND DELIVERY WINDOWS
+
+Task 1: Hub-code BST and height
+  Insertion order: ['HUB-M', 'HUB-C', 'HUB-T', 'HUB-A', 'HUB-E', 'HUB-R', 'HUB-Z']
+  Search HUB-R: True | Search HUB-X: False
+  Tree height (edges): 2
+  Height after sorted insertion: 6
+  Sorted insertion creates a skewed tree and can degrade operations to O(n).
+
+Task 2: Parcel tracking hash map
+  Repeated scans at same hub: [('PKG-100', 'HUB-A'), ('PKG-300', 'HUB-A')]
+
+Task 3: Ten-hub network
+  HUB-A: ['HUB-B', 'HUB-C']
+  HUB-B: ['HUB-D', 'HUB-E']
+  HUB-C: ['HUB-F']
+  HUB-D: ['HUB-G']
+  HUB-E: ['HUB-G', 'HUB-H']
+  HUB-F: ['HUB-H']
+  HUB-G: ['HUB-I']
+  HUB-H: ['HUB-I']
+  HUB-I: ['HUB-J']
+  HUB-J: []
+  Fewest-hop route HUB-A -> HUB-J: ['HUB-A', 'HUB-B', 'HUB-D', 'HUB-G', 'HUB-I', 'HUB-J']
+  Hubs reachable from central depot HUB-A: ['HUB-A', 'HUB-B', 'HUB-D', 'HUB-G', 'HUB-I', 'HUB-J', 'HUB-E', 'HUB-H', 'HUB-C', 'HUB-F']
+
+Task 4: Highest-average 4-hour parcel window
+  Hourly parcel counts: [30, 35, 40, 45, 50, 80, 90, 85, 70, 60, 55, 50]
+  Best window starts at hour 5: [80, 90, 85, 70]; average=81.25 parcels/hour
+
+Task 5: Route palindrome
+  'HUB-A -> HUB-B -> HUB-A' -> False
+  'Hub-A / Hub-B / Hub-C' -> False
+  'A-B-C-B-A' -> True

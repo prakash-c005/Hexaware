@@ -1,0 +1,5 @@
+claim_id,policy_number,incident_date,daily_claim_count
+CLM-1001,POL 88-A,2026-12-01,85
+CLM-1002,pol88-a,2026-12-01,110
+CLM-1003,POL-19,2026-12-02,125
+CLM-1004, POL 19 ,2026-12-02,140

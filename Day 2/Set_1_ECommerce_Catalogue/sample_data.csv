@@ -1,0 +1,7 @@
+category,sku,requests_per_minute,order_value
+Electronics,SKU-000001,120,10
+Books,SKU-000002,150,15
+Clothing,SKU-000003,180,20
+Computers,SKU-000004,210,25
+Cameras,SKU-000005,190,30
+Audio,SKU-000006,170,35

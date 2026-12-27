@@ -1,0 +1,32 @@
+SET 2 – INSURANCE CLAIMS PROCESSING
+
+Task 1: Claim ID BST
+  Inorder: [280, 320, 350, 390, 420, 450, 480, 510, 600]
+  Preorder: [450, 320, 280, 390, 350, 420, 510, 480, 600]
+  Postorder: [280, 350, 420, 390, 320, 480, 600, 510, 450]
+  Search 390: True | Search 999: False
+  Inorder traversal returns claims in ascending sorted order.
+
+Task 2: Duplicate / near-duplicate claim detection
+  Duplicate pairs (new claim, original): [('CLM-1002', 'CLM-1001')]
+  Hash collisions are resolved by dictionary equality checks; distinct keys remain distinct.
+
+Task 3: Approval-stage graph
+  Shortest path registration -> settlement: ['registration', 'assessment', 'settlement']
+  Loop in approval graph: False
+  Loop after adding surveyor -> registration: True
+
+Task 4: Consecutive days above 100 claims
+  Counts=[85, 110, 125, 140, 98, 115, 130, 145, 150, 90, 105, 120]
+  Longest run starts at day index 5, length=4 days
+
+Task 5: Merge two regional sorted claim lists
+  North: [101, 108, 115, 130, 145]
+  South: [103, 110, 120, 125, 150]
+  Merged: [101, 103, 108, 110, 115, 120, 125, 130, 145, 150]
+
+Edge-case checks
+  Empty claim list duplicates: []
+  Empty graph path: []
+  Empty daily counts: (None, 0)
+  Merge with empty list: [2, 4, 6]
