@@ -1,0 +1,18 @@
+SET 3 - HOSPITAL APPOINTMENT DESK
+
+Task 1 - 20,000 patients; 1,000 successful lookups
+Linear search=0.400853s | Binary search=0.002925s
+
+Task 2 - Sort 1,000 appointments by urgency then arrival
+Selection sort: 994 swaps, 0.0667s
+Quick sort: 4809 swaps, 0.0017s
+Both results correctly sorted: True
+
+Task 3 - Double-booked records: 1
+
+Task 4 - Walk-in queue next token: P001
+Recently viewed patient from stack: Patient102
+
+Task 5 - Maximum non-overlapping appointments
+Dynamic programming=5 | Greedy earliest-finish=5
+For unweighted intervals, earliest-finish greedy is optimal; DP provides a comparison.

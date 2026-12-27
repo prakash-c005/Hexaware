@@ -1,0 +1,21 @@
+SET 2 - RETAIL BANKING TRANSACTION REVIEW
+
+Task 1 - Search comparisons for 100,000 sorted transaction IDs
+Binary best=1, average successful=15.689, worst unsuccessful=16
+Linear best=1, average successful=50000.5, worst=100000
+
+Task 2 - Sorting 1,000 statement records
+Insertion sort and merge sort produce ascending posting dates: True
+Original order for equal earliest timestamps: [0, 1, 646, 689, 766]
+Both implementations are stable: equal-date records retain their input order.
+
+Task 3 - Duplicate postings detected: 1
+
+Task 4 - Custom queue next review: TX101
+Custom stack reverse last adjustment: adjustment B
+Built-in deque popleft: TX101 | built-in list pop: adjustment B
+
+Task 5 - Minimum and maximum among 10,000 amounts
+Divide and conquer=(-500, 250000), time=0.003024s
+Brute-force built-ins=(-500, 250000), time=0.000287s
+Results match: True
